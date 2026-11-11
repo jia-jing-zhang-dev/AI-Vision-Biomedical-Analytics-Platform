@@ -4,7 +4,7 @@ from pathlib import Path
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parent   # works from any working directory
-# Cellpose is installed on the Hugging Face Space, not on Streamlit Cloud
+# Cellpose is optional (requirements-dev.txt); the app hides it when not installed
 CELLPOSE_ONLINE = importlib.util.find_spec("cellpose") is not None
 
 st.set_page_config(
